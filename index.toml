@@ -152,8 +152,8 @@ hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
-file = "mods/isolation-0.17.2.jar"
-hash = "2696fa9026382db629e0a0e1a7ae18c0d5c3743d9fe3b23a8bb58d76751f20b0"
+file = "mods/isolation-0.17.3.jar"
+hash = "66c49a265a55952788706a9b148684e46c63e7b9fe12c5be37a4d3f3c471ca23"
 
 [[files]]
 file = "mods/kubejs.pw.toml"

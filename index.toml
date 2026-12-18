@@ -143,8 +143,8 @@ hash = "c9f1d5f4883252ca57b26c2fd4264a12f3b407be21097bbfefacdcb9fa9d7e4a"
 metafile = true
 
 [[files]]
-file = "mods/halogen-1.4.0.jar"
-hash = "194d1a5005d266adb54a4542ba671c50c2cad522783b3a2fc3466e8421a2fdba"
+file = "mods/halogen-1.4.1.jar"
+hash = "37a7888d17e76f02a0ce621ad9ecb279df95f215a7b0a2a4edf09a5a7b891f7c"
 
 [[files]]
 file = "mods/iris.pw.toml"

@@ -216,6 +216,11 @@ hash = "8ffd81a5e0b4c3bc2daf0d86714ef56df4beb1ed87a5c41c4e9bbb94a7006bc1"
 metafile = true
 
 [[files]]
+file = "shaderpacks/body-camera-shader.pw.toml"
+hash = "b85e426d5855bc8a36ef0a7288eb030fbb30d0c77836e828fc415d37597fa05c"
+metafile = true
+
+[[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
 hash = "31135d68099785a089f03c458fb5d1e8060a4ccec81dd3b8c36ae34ea4b9c121"
 metafile = true

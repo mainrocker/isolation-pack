@@ -1,0 +1,13 @@
+name = "Body Camera"
+filename = "Body Camera Shader - V1.6.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/by2i3tnt/versions/5iEu1h6y/Body%20Camera%20Shader%20-%20V1.6.2.zip"
+hash-format = "sha512"
+hash = "b016c9185acacb4d66478a060969511242a165bdfc4641aa3eddf864e2b457ebf0fd4f975ce78855cd181604a3bd1ae70a3d3611e5005a2794cc057b9c994352"
+
+[update]
+[update.modrinth]
+mod-id = "by2i3tnt"
+version = "5iEu1h6y"
